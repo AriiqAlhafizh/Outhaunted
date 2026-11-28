@@ -23,7 +23,7 @@ public class PlayerAttack : MonoBehaviour
     [Header("References")]
     //public SideAttack attackAnim;
     public PlayerMovement pMovement;
-    public PlayerInputHandler input;
+    public PlayerEyeInputHandler input;
     public PlayerAnimations pAnimation;
     public PogoAbility playerPogo;
     Rigidbody2D rb;
@@ -60,7 +60,7 @@ public class PlayerAttack : MonoBehaviour
         }
         //attackAnim = GetComponentInChildren<SideAttack>();
         pMovement = GetComponent<PlayerMovement>();
-        input = GetComponent<PlayerInputHandler>();
+        input = GetComponent<PlayerEyeInputHandler>();
         pAnimation = GetComponent<PlayerAnimations>();
         
         attackCooldown = PlayerManager.Instance.CurrentCharacter.attackCooldown;

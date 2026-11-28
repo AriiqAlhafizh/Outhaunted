@@ -6,7 +6,7 @@ public class PlayerMovement : MonoBehaviour
     [Header("References")]
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Collider2D col;
-    [SerializeField] private PlayerInputHandler input;
+    [SerializeField] private PlayerEyeInputHandler input;
     [SerializeField] private SpriteRenderer sr;
     [SerializeField] private PlayerAnimations pAnimation;
 
@@ -45,7 +45,9 @@ public class PlayerMovement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         col = GetComponent<BoxCollider2D>();
-        input = GetComponent<PlayerInputHandler>();
+        
+        input = GetComponent<PlayerEyeInputHandler>();
+
         sr = GetComponentInChildren<SpriteRenderer>();
         pAnimation = GetComponent<PlayerAnimations>();
 

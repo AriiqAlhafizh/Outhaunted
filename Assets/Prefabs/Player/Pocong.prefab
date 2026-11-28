@@ -671,6 +671,7 @@ GameObject:
   - component: {fileID: 542617035554062137}
   - component: {fileID: 8107533693306888251}
   - component: {fileID: 2993803275808120179}
+  - component: {fileID: 7821630669114794313}
   m_Layer: 6
   m_Name: Pocong
   m_TagString: Player
@@ -936,7 +937,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5330264819161359538}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d2a8374e83ca0d64e939589b53198ca7, type: 3}
   m_Name: 
@@ -1081,6 +1082,32 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PogoAbility
   pogoSound: {fileID: 8300000, guid: d56801d57b381654c9d687473fdeca0b, type: 3}
+--- !u!114 &7821630669114794313
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5330264819161359538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b6a3097cded9f045a912a9f598be9a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerEyeInputHandler
+  port: 5005
+  maxAgeMs: 250
+  minConf: 0.6
+  enterFrames: 3
+  releaseFrames: 2
+  jumpCooldownS: 0.15
+  attackCooldownS: 0.3
+  carryDirectionIntoJump: 1
+  carryWindowS: 0.35
+  debugState: 0
+  debugLabel: 
+  debugConf: 0
+  debugPacketAgeMs: 0
+  debugLogStateChanges: 0
 --- !u!1 &7447538106580959649
 GameObject:
   m_ObjectHideFlags: 0
