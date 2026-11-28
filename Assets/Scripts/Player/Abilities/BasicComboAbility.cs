@@ -61,6 +61,8 @@ public class BasicComboAbility : Ability
             context.Attack.pAnimation.OverrideAnimation();
 
             playerSFX.PlayAudio(playerSFX.combo);
+
+            sbUI.AddProgress(100f / maxCombo);
         }
     }
     private void ResetCombo()

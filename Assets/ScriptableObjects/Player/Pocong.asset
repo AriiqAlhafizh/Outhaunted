@@ -18,7 +18,7 @@ MonoBehaviour:
   tutorialSceneName: PocongTutorialScene
   maxHealth: 999999
   moveSpeed: 4
-  jumpForce: 5
+  jumpForce: 6
   attackDamage: 2
   pogoCooldown: 0.25
   attackCooldown: 1
