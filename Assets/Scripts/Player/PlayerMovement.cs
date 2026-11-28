@@ -170,11 +170,11 @@ public class PlayerMovement : MonoBehaviour
                 pAnimation.StartOnAir();
             }
         }
-        else if (rb.linearVelocity.y > 0 && !isJumping)
-        {
-            // Jump released early: apply extra gravity
-            rb.linearVelocity += (lowJumpMultiplier - 1) * Physics2D.gravity.y * Time.deltaTime * Vector2.up;
-        }
+        //else if (rb.linearVelocity.y > 0 && !isJumping)
+        //{
+        //    // Jump released early: apply extra gravity
+        //    rb.linearVelocity += (lowJumpMultiplier - 1) * Physics2D.gravity.y * Time.deltaTime * Vector2.up;
+        //}
 
         //// Falling
         //if (rb.linearVelocity.y < 0)

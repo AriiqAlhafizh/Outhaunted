@@ -289,11 +289,11 @@ public class PlayerEyeInputHandler : MonoBehaviour
                 if (JumpPressed != null) JumpPressed();
             }
         }
-        //else if (_jumpHeld)
-        //{
-        //    _jumpHeld = false;
-        //    if (JumpReleased != null) JumpReleased();
-        //}
+        else if (_jumpHeld)
+        {
+            _jumpHeld = false;
+            if (JumpReleased != null) JumpReleased();
+        }
 
         // --- serang: masuk Down = tekan, keluar Down = lepas ---
         if (_state == EyeState.Down)
