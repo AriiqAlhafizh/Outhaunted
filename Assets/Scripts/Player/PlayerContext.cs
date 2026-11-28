@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PlayerContext : MonoBehaviour
 {
-    public PlayerInputHandler Input { get; private set; }
+    public PlayerEyeInputHandler Input { get; private set; }
     public PlayerMovement Movement { get; private set; }
     public PlayerAttack Attack { get; private set; }
     public Rigidbody2D Rigidbody { get; private set; }
@@ -11,7 +11,7 @@ public class PlayerContext : MonoBehaviour
 
     void Awake()
     {
-        Input = GetComponent<PlayerInputHandler>();
+        Input = GetComponent<PlayerEyeInputHandler>();
         Movement = GetComponent<PlayerMovement>();
         Attack = GetComponent<PlayerAttack>();
         Rigidbody = GetComponent<Rigidbody2D>();

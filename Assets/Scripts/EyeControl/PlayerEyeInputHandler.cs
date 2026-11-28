@@ -101,7 +101,8 @@ public class PlayerEyeInputHandler : MonoBehaviour
     private string _parsedJson;
     private long _lastFrameId = -1;
     private EyePacket _packet;
-
+    public Action DashPressed;
+    public Action DownPressed;
     private static readonly Stopwatch Clock = Stopwatch.StartNew();
 
     // ---------------- Siklus hidup ----------------
@@ -211,6 +212,8 @@ public class PlayerEyeInputHandler : MonoBehaviour
 
         // dipanggil tiap frame agar tombol yang tertunda cooldown tetap ditekan begitu cooldown selesai
         Apply(_state, now);
+
+        UnityEngine.Debug.Log("EyeInputHandler: state=" + _state + ", MovementVector=" + MovementVector + ", JumpHeld=" + _jumpHeld + ", AttackHeld=" + _attackHeld);
     }
 
     private EyeState RawToState(EyePacket p)
@@ -277,7 +280,7 @@ public class PlayerEyeInputHandler : MonoBehaviour
         if (_state == EyeState.Left) x = -1f;
         else if (_state == EyeState.Right) x = 1f;
         else if (_state == EyeState.Up && carryDirectionIntoJump) x = _carryDir;
-        MovementVector = new Vector2(x, 0f);
+        MovementVector = new Vector2(x, -1f);
 
         // --- lompat: masuk Up = tekan, keluar Up = lepas (pasangan selalu seimbang) ---
         if (_state == EyeState.Up)
